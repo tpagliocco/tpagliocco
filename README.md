@@ -55,10 +55,10 @@ SSO for 25M+, e-commerce funnels, mobile ecosystems, and competitive gaming plat
 ### About Me
 <p align="left"> <img src="https://img.shields.io/badge/Leadership-40%2B_Team_Members_Managed-blue?style=flat" /> <img src="https://img.shields.io/badge/Product_Culture-Builder_&_Coach-green?style=flat" /> <img src="https://img.shields.io/badge/Public_Speaking-Open_for_Keynotes-red?style=flat" /> </p>
 
-🎯 SVP of Product @ Aldar
+🎯 Associate Director of Global Product Management @ Aldar
 Leading product strategy, AI integration, digital transformation, and multi-vertical product ecosystems.
 
-🏗️ Former CPO @ Rai Digital
+🏗️ Former CPO @ Rai Digital / Saudi Post Logistics (JV) 
 Built national-scale platforms across logistics, C2, IoT, and government data.
 
 ✈️ Former Head of Product @ Boeing
