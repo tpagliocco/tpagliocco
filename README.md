@@ -22,7 +22,7 @@ I lead large-scale digital product organizations, architect operating models tha
 
 My craft sits at the intersection of product strategy, organizational design, culture building, digital twins, AI-driven platforms, and high-performance execution.
 
-I’m currently SVP of Global Product Management at Aldar, driving one of the most ambitious product transformations in the Middle East across real estate, education, retail, hospitality, and smart cities.
+I’m currently Associate Director of Global Product Management at Aldar, driving one of the most ambitious product transformations in the Middle East across real estate, education, retail, hospitality, and smart cities.
 
 ### What I Work On
 <p align="left">
